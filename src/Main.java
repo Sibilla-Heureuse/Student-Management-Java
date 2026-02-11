@@ -28,7 +28,7 @@ public class Main {
         }
 
         try {
-            students.put(5, null);   // manually adding null
+            students.put(5, null);
             System.out.println("Added null value student.");
         } catch (NullPointerException e) {
             System.out.println("Error: Null key or value not allowed!");
@@ -39,8 +39,8 @@ public class Main {
         manager.sortStudents(students);
         System.out.println();
 
-        manager.searchStudent(students, 2);   // valid
-        manager.searchStudent(students, 10);  // invalid
+        manager.searchStudent(students, 2);
+        manager.searchStudent(students, 10);
 
         System.out.println();
 
@@ -49,7 +49,7 @@ public class Main {
 
         System.out.println();
 
-        manager.removeStudent(students, 3);   // valid
-        manager.removeStudent(students, 100); // invalid
+        manager.removeStudent(students, 3);
+        manager.removeStudent(students, 100);
     }
 }
